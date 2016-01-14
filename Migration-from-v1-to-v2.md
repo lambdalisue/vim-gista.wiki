@@ -3,12 +3,15 @@
 ## Authentication
 
 Use `:Gista login [--username={USERNAME}]` or `:Gista logout` instead of `:Gista --login` or `:Gista --logout`.
+
 Note that a new vim-gista support a temporal authorization so once you configure `g:gista#client#default_username`, you won't need to manually login unless you would like to switch the account or API.
+
 See `:Gista login -h` or `:Gista logout -h` for more detail.
 
 ## Listing
 
 Use `:Gista list [{LOOKUP}]` instead of `:Gista --list` to list gists.
+
 See `:Gista list -h` for more detail.
 
 Additionally, the default mappings provided in `gista-list` are drastically changed as well.
@@ -16,12 +19,15 @@ Hit `?` in `gista-list` window to check new mappings.
 
 ## Opening
 Use `:Gista open [{GISTID}] [{FILENAME}]` or `:edit gista-file:{APINAME}:{GISTID}:{FILENAME}` instead of `:Gista --open` to open a gist file.
+
 Any buffer with buffer name like `gista-file:{APINAME}:{GISTID}:{FILENAME}` will automatically be connected to a remote gist.
+
 Executing `:write` command in a connected buffer will patch the content to the remote gist. A bang (!) is required for `:write` command when the remote content seems be modified.
 To disconnect from a remote gist (`:Gista --disconnect` in v1), give a new local filename by `:file {NEW_FILENAME}`.
 
 ## Posting
 Use `:Gista post` instead of `:Gista` or `:Gista --post`.
+
 See `:Gista post -h` for more detail.
 
 ## Editing
@@ -39,6 +45,7 @@ Note that no alternative command for `:Gista --is-starred` is provided.
 ## Browsing
 
 Use `:Gista browse` instead of `:Gista --browse`. v2 does not require `tyru/open-browser.vim` for browsing.
+
 See `:Gista browse -h` for more detail.
 
 ## Anonymous mode
@@ -72,4 +79,5 @@ v1 option name | v2 alternative option name | Remarks
 # Unite / CtrlP
 
 Use [vim-gista-unite](https://github.com/lambdalisue/vim-gista-unite) to enable unite feature.
+
 Use [vim-gista-ctrlp](https://github.com/lambdalisue/vim-gista-ctrlp) to enable CtrlP feature which had not been supported in v1.
